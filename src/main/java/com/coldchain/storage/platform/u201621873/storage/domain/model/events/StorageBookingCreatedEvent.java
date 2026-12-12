@@ -13,6 +13,9 @@ import java.time.LocalDateTime;
  * @param requestedAt       request date and time
  * @author Student Full Name
  */
-public record StorageBookingCreatedEvent(Long roomId, Long bookingId, StorageCapacity requestedCapacity,
-                                         LocalDateTime requestedAt) {
+public record StorageBookingCreatedEvent(
+        Long roomId,
+        Long bookingId,
+        StorageCapacity requestedCapacity,
+        LocalDateTime requestedAt) {
 }
