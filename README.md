@@ -1,14 +1,13 @@
-# ColdChain Storage Platform
+# AgroFlow Platform
 
 ## Overview
 
-RESTful API for Ransa's ColdChain case: query cold rooms and register storage bookings.
+RESTful API for Netafim's AgroFlow case: query water stations and register supply orders.
 Built with Java 27, Spring Boot 4.2.0, Spring Data JPA and MySQL, following Domain-Driven Design and CQRS.
 
-| Method | Path                       | Description                |
-|--------|----------------------------|----------------------------|
-| GET    | `/api/v1/cold-rooms`       | List cold rooms            |
-| POST   | `/api/v1/storage-bookings` | Register a storage booking |
+| Method | Path                     | Description             |
+|--------|--------------------------|-------------------------|
+| GET    | `/api/v1/water-stations` | List water stations     |
 
 Swagger UI: `http://localhost:8080/swagger-ui.html`
 
@@ -19,5 +18,5 @@ Swagger UI: `http://localhost:8080/swagger-ui.html`
 
 ## Running
 
-MySQL on `localhost:3306` (schema `coldchain_storage_os` is created automatically).
+MySQL on `localhost:3306` (schema `agroflow_irrigation_os` is created automatically).
 Set `DATABASE_USER` and `DATABASE_PASSWORD` if they differ from the defaults, then run `mvn spring-boot:run`.

@@ -8,11 +8,11 @@
         <version>4.2.0</version>
         <relativePath/>
     </parent>
-    <groupId>com.coldchain.storage</groupId>
-    <artifactId>eb7793u201621873</artifactId>
+    <groupId>com.agroflow.irrigation</groupId>
+    <artifactId>eb7800u201621873</artifactId>
     <version>1.0.0</version>
-    <name>eb7793u201621873</name>
-    <description>ColdChain RESTful API to query cold rooms and register storage bookings.</description>
+    <name>eb7800u201621873</name>
+    <description>AgroFlow RESTful API to query water stations and register supply orders.</description>
 
     <properties>
         <java.version>27</java.version>
