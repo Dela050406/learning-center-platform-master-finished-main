@@ -8,6 +8,7 @@ Built with Java 27, Spring Boot 4.2.0, Spring Data JPA and MySQL, following Doma
 | Method | Path                     | Description             |
 |--------|--------------------------|-------------------------|
 | GET    | `/api/v1/water-stations` | List water stations     |
+| POST   | `/api/v1/supply-orders`  | Register a supply order |
 
 Swagger UI: `http://localhost:8080/swagger-ui.html`
 
